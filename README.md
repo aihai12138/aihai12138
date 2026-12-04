@@ -20,9 +20,9 @@
 
 用公开数据判断技术生命周期阶段的研究工具包。
 
-- 采集 GitHub / Stack Overflow / npm / Hacker News 四个公开 API，回填 24 个月、309 条数据
+- 采集 GitHub / Stack Overflow / npm / Hacker News 四个公开 API，回填 60 个月、1051 条数据
 - 特征工程 + 五阶段信号融合判定，每条结论附带证据链
-- 滚动回测 + 单信号对照：多信号融合 50.0%，baseline 36.4%
+- 滚动回测 + 单信号对照 + 样本外分层：融合 63.6%，baseline 47.1%
 - 初始假设被回测推翻的过程和修正记录都保留在报告里
 
 [项目地址](https://github.com/aihai12138/tech-trend-radar) · [过程记录](https://github.com/aihai12138/tech-trend-radar/blob/main/docs/blog.md)
@@ -31,7 +31,7 @@
 
 | 公开仓库 | 真实数据点 | 回测观测点 |
 |:---:|:---:|:---:|
-| 2 | 309 | 80 |
+| 2 | 1051 | 520 |
 
 ## 技能
 
