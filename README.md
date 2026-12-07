@@ -9,12 +9,23 @@
 
 ## 关于我
 
-写 Python 和 SQL，主要做数据相关的活。喜欢那种能用数据把问题说清楚的事情，所以业余时间做了下面这个项目。
+写 Python 和 SQL，主要做数据相关的活。喜欢那种能用数据把问题说清楚的事情，所以业余时间做了下面这些项目。
 
 - 技术栈：Python · SQLite · pandas · Streamlit · FastAPI · Docker
 - 关注方向：数据处理、可复现的分析方法、把混乱的原始数据整理成能用的结论
 
 ## 项目
+
+### [Agent Skill Radar](https://github.com/aihai12138/agent-skill-radar)
+
+给 Agent Skill 生态做发现、整理和质检的工具。
+
+- 采集 132 个公开仓库的 667 个真实 `SKILL.md`，按完整正文 / 说明片段 / 仅索引三档如实标注
+- 用途分类 + 热度加权排序，每条配大白话介绍和风险证据；只做静态分析，不执行外部脚本
+- 交付两层：给人看的 Streamlit 看板与技能目录，给 Agent 用的可安装 skill 包
+- 人工标注 30 个样本对照规则，分类一致率 36.7%、风险一致率 56.7%——误差和局限都保留在报告里
+
+[项目地址](https://github.com/aihai12138/agent-skill-radar) · [技能目录](https://github.com/aihai12138/agent-skill-radar/blob/main/CATALOG.md)
 
 ### [Tech Trend Radar](https://github.com/aihai12138/tech-trend-radar)
 
@@ -29,9 +40,10 @@
 
 ## 数据
 
-| 公开仓库 | 真实数据点 | 回测观测点 |
-|:---:|:---:|:---:|
-| 2 | 1051 | 520 |
+| 项目 | 来源仓库 | 数据规模 | 验证观测 |
+|---|---:|---:|---:|
+| Agent Skill Radar | 132 | 667 个技能 | 30 个人工标注 |
+| Tech Trend Radar | 2 | 1051 条数据点 | 520 个观测点 |
 
 ## 技能
 
