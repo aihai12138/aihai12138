@@ -22,8 +22,8 @@
 
 - 采集 GitHub / Stack Overflow / npm / Hacker News 四个公开 API，回填 60 个月、1051 条数据
 - 特征工程 + 五阶段信号融合判定，每条结论附带证据链
-- 滚动回测 + 单信号对照 + 样本外分层：融合 63.6%，baseline 47.1%
-- 初始假设被回测推翻的过程和修正记录都保留在报告里
+- 滚动回测 + 单信号对照 + 样本外分层：在 87 个配对样本上融合 59.8%、单信号 64.4%——结论是融合没跑赢单信号
+- 修正了命中率统计口径（弃权误算成判错、代理样本循环论证），假设被推翻和修正的过程都保留在报告里
 
 [项目地址](https://github.com/aihai12138/tech-trend-radar) · [过程记录](https://github.com/aihai12138/tech-trend-radar/blob/main/docs/blog.md)
 
